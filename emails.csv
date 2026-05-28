@@ -1,0 +1,8 @@
+```csv
+text,label
+"Click here to win free money now","phishing"
+"Your bank account has been suspended","phishing"
+"Meeting scheduled for tomorrow","safe"
+"Project report attached","safe"
+"Verify your PayPal account immediately","phishing"
+```
